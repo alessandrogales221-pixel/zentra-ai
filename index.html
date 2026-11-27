@@ -62,7 +62,17 @@ a.textContent="Hai scritto: "+q.value+
 "\n\nLa connessione al motore AI sarà attivata nel prossimo passaggio.";
 q.value="";
 }
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "INSERISCI_QUI_IL_PROJECT_URL";
+const SUPABASE_KEY = "INSERISCI_QUI_LA_PUBLISHABLE_KEY";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 </script>
-</body>
+</body>https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2
 </html>
 
